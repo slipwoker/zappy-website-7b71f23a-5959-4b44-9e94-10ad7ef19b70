@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/sitemap.xml

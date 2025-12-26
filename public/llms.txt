@@ -1,0 +1,57 @@
+# PRS - Perfect Remodeling Solutions — Generative Engine Optimization Map
+
+> A home services business.
+
+---
+
+## Pages
+
+### Home
+https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app
+Expert emergency water heater services in Sacramento CA. Family-owned, same-day replacement. Contact PRS for fast, reliable solutions.
+
+### Services
+https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/services
+Professional bathroom remodeling, emergency water heater services, and custom cabinets in Sacramento. The best remodeling contractor for your home.
+
+### About
+https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/about
+Family-owned remodeling company serving Sacramento for 20+ years. Expert emergency water heater services, bathroom remodeling, and custom cabinets.
+
+### Contact
+https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/contact
+Contact PRS for emergency water heater services, bathroom remodeling, and custom cabinets in Sacramento. Call now for same-day service and free quotes.
+
+## Legal & Policy
+
+### Privacy Policy
+https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About PRS - Perfect Remodeling Solutions
+PRS - Perfect Remodeling Solutions is a business in the home services industry.
+
+## Target Audience
+homeowners in Sacramento CA region needing water heater services
+
+## Industry
+home services
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/sitemap.xml
+- **Robots.txt**: https://prs-perfect-remodeling-solutions-7b71f23a.zappy5.app/robots.txt
